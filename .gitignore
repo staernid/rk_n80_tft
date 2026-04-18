@@ -1,0 +1,27 @@
+# Compiled binaries
+tft_tool
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.clangd/
+.cache/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Build directories (if any)
+build/
+bin/
+obj/
+
+# STB headers are included in the repo, but if they were generated/downloaded we might ignore them. 
+# In this case they are small enough and central to the POC, so we keep them.

@@ -1,0 +1,5 @@
+The original client allows setting playback interval in ms, default being 50ms (or so I think) and a maximum of 200 frames.
+
+One can upload one frame (still image) or a sequence of frames (for example a gif).
+
+The client also has the user crop the imported images before inserting them as frames and finally uploading to the device.
